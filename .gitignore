@@ -1,0 +1,19 @@
+# Compilados y ejecutables
+*.exe
+*.o
+*.obj
+*.out
+
+# Entornos y configuración de IDE
+.vscode/
+.idea/
+
+# Archivos de respaldo y temporales
+*.bak
+*~
+*.swp
+
+# Multimedia pesada no requerida
+Audios/
+*.mp4
+*.ogg
