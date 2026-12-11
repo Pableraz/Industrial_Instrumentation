@@ -14,6 +14,7 @@ El proyecto contiene las implementaciones en lenguaje C para el control de las c
 | [`02_Control_Temperatura`](./02_Control_Temperatura) | **Temperatura** | NTC, Termopar Tipo K, RTD PT100 | ON/OFF térmico y Proporcional (P) | Tabla de variables por zona |
 | [`03_Control_Presion`](./03_Control_Presion) | **Presión** | Piezorresistivo, Piezoeléctrico, Diferencial (0–10 bar) | ON/OFF y Proporcional (P) | Barras ASCII de desviación |
 | [`04_Control_Flujo`](./04_Control_Flujo) | **Flujo / Caudal** | Flujómetros 4–20 mA (0–100 L/min) | ON/OFF para bombas y Proporcional para VFD | Panel ANSI a color en tiempo real |
+| [`05_Proyecto_Final_Control_Multivariable`](./05_Proyecto_Final_Control_Multivariable) | **Multivariable (Temp, Presión, Flujo, Nivel)** | DS18B20, Piezorresistivo 0–5 bar, YF-S201, HC-SR04 | Ciclo térmico ON/OFF con histéresis (35–40 °C) + Modo Manual | TFT 3.5" ST7796S (LovyanGFX) + Encoder KY-040 |
 
 ---
 
@@ -32,7 +33,8 @@ $$I_{\text{salida}} = 4.0 + \left( \frac{\text{Salida}\%}{100.0} \right) \times 
 ## 🛠️ Requisitos y Compilación
 
 ### Requisitos:
-- Compilador de C compatible con C99 / C11 (GCC / MinGW, Clang o MSVC).
+- Compilador de C compatible con C99 / C11 (GCC / MinGW, Clang o MSVC) para las actividades `01`–`04`.
+- **Arduino IDE** (con soporte para **ESP32-S3** y librerías `LovyanGFX`, `OneWire`, `DallasTemperature`) para el proyecto final `05_Proyecto_Final_Control_Multivariable`.
 
 ### Instrucciones de compilación general:
 Para compilar cualquiera de las actividades:
